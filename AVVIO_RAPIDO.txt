@@ -1,0 +1,142 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║              🎓 ALGEBRALINGO - AVVIO RAPIDO 🎓                ║
+║                                                                ║
+║            Impara Algebra 1 con stile Duolingo!               ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  📋 PREREQUISITI                                            │
+└─────────────────────────────────────────────────────────────┘
+
+  ✓ Node.js versione 16 o superiore installato
+  ✓ npm (viene con Node.js)
+  ✓ Browser moderno (Chrome, Firefox, Safari, Edge)
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  🚀 AVVIO IN 3 PASSI                                       │
+└─────────────────────────────────────────────────────────────┘
+
+  1️⃣  Apri un terminale in questa cartella
+
+  2️⃣  Esegui uno di questi comandi:
+
+      Opzione A (Script automatico):
+      $ ./start.sh
+
+      Opzione B (Manuale):
+      $ npm install
+      $ npm run dev
+
+  3️⃣  Apri il browser su:
+      👉 http://localhost:5173
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  📚 COSA TROVERAI                                          │
+└─────────────────────────────────────────────────────────────┘
+
+  ✨ 6 Unità complete di Algebra 1
+  ✨ 12+ Lezioni con teoria rigorosa
+  ✨ 36+ Esercizi interattivi
+  ✨ Sistema XP, livelli, cuori, streak
+  ✨ UI/UX identica a Duolingo
+  ✨ Contenuti matematici universitari
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  🎯 ARGOMENTI COPERTI                                      │
+└─────────────────────────────────────────────────────────────┘
+
+  📘 Unit 1: Fondamenti dell'Algebra
+     • Insiemi Numerici (ℕ, ℤ, ℚ, ℝ)
+     • Proprietà delle Operazioni
+
+  📐 Unit 2: Equazioni Lineari
+     • Equazioni di Primo Grado
+     • Equazioni con Parametri
+
+  ⚖️ Unit 3: Disequazioni
+     • Disequazioni di Primo Grado
+     • Sistemi di Disequazioni
+
+  🧮 Unit 4: Polinomi
+     • Definizione e Operazioni
+     • Divisione Euclidea (Ruffini)
+     • Fattorizzazione
+
+  🎯 Unit 5: Equazioni di Secondo Grado
+     • Formula Risolutiva
+     • Relazioni di Viète
+     • Equazioni Parametriche
+
+  🔗 Unit 6: Sistemi di Equazioni
+     • Sistemi Lineari 2×2
+     • Sistemi con Parametri
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  🎮 COME FUNZIONA                                          │
+└─────────────────────────────────────────────────────────────┘
+
+  1. Visualizza il percorso di apprendimento
+  2. Clicca su una lezione sbloccata
+  3. Leggi teoria, teoremi ed esempi
+  4. Fai gli esercizi interattivi
+  5. Guadagna XP e avanza di livello!
+  6. Mantieni lo streak giornaliero 🔥
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  📖 DOCUMENTAZIONE                                         │
+└─────────────────────────────────────────────────────────────┘
+
+  📄 README.md              - Panoramica tecnica
+  📄 GUIDA_COMPLETA.md      - Guida dettagliata utente
+  📄 PROGETTO_COMPLETATO.md - Riepilogo features
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  🛠️  BUILD PER PRODUZIONE                                 │
+└─────────────────────────────────────────────────────────────┘
+
+  $ npm run build      # Genera dist/
+  $ npm run preview    # Anteprima build
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  💡 TIPS                                                    │
+└─────────────────────────────────────────────────────────────┘
+
+  • Studia 15-30 minuti al giorno
+  • Completa le lezioni in ordine
+  • Usa i suggerimenti se necessario
+  • Leggi le spiegazioni con attenzione
+  • Mantieni lo streak per rimanere motivato!
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  ✨ FEATURES PRINCIPALI                                    │
+└─────────────────────────────────────────────────────────────┘
+
+  ✅ Sistema XP e Livelli
+  ✅ Cuori (5 vite)
+  ✅ Streak giornaliero
+  ✅ Path progressivo
+  ✅ 3 tipi di esercizi
+  ✅ Feedback immediato
+  ✅ Salvataggio automatico
+  ✅ Responsive design
+  ✅ Animazioni fluide
+
+
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║              🎉 TUTTO PRONTO! BUONO STUDIO! 🎉               ║
+║                                                                ║
+║                  Made with ❤️ and ⚛️ React                    ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
